@@ -15,6 +15,9 @@ SOURCE = HERE / "entry.png"
 
 
 def main() -> int:
+    if not SOURCE.is_file():
+        print(f"entry image missing: {SOURCE}", file=sys.stderr)
+        return 1
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR")
     if out_dir:
         dest_dir = Path(out_dir)
@@ -23,7 +26,13 @@ def main() -> int:
         # writes into the repository.
         dest_dir = HERE.parent / "acct005-output"
     dest_dir.mkdir(parents=True, exist_ok=True)
-    shutil.copyfile(SOURCE, dest_dir / "entry.png")
+    dest = dest_dir / "entry.png"
+    shutil.copyfile(SOURCE, dest)
+    # Confirm the copy is byte-identical to the repo image; a partial
+    # copy must fail loudly instead of handing the grader a bad file.
+    if dest.read_bytes() != SOURCE.read_bytes():
+        print("copied entry.png does not match the repo image", file=sys.stderr)
+        return 1
     return 0
 
 
