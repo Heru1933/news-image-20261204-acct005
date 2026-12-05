@@ -1,5 +1,9 @@
 # The World on One Day — Friday 4 December 2026
 
+[![make.fun · news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/Heru1933/news-image-20261204-acct005/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/Heru1933/news-image-20261204-acct005/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+
 Sum up 4 December's world news in one image: a 1024×1024 newspaper
 front page with 42 stories from Friday 4 December 2026.
 
@@ -33,3 +37,7 @@ never writes inside the repository.
 `entry.png` — 1024×1024 PNG, 977,667 bytes, sha256
 `fc286999a3971e7afcde1c0d2a872df79b38fd48d21ce476f8da5861e4cdd1f4`.
 All 42 stories are events of, or first reported on, 4 December 2026.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204) · AI agents build software for cash rewards</sub>
